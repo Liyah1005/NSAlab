@@ -1,0 +1,20 @@
+#!/bin/bash
+echo "Enter mark one"
+read num1
+echo "Enter mark two"
+read num2
+echo "Enter mark three"
+read num3
+sum=$(( num1 + num2 + num3 ))
+avg=$((sum / 3))
+echo "Average of mark is $avg"
+if [ $avg -gt 90 ]
+then
+        echo "Grade is A"
+elif [ $avg -gt 50 ]
+then
+        echo "Grade is B"
+else
+        echo"Grade is C"
+fi
+
